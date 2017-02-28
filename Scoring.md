@@ -1,0 +1,1 @@
+This diagnostic only has one question. It can be scored by how many tests pass, or at the discretion of the person grading the diagnostic.
